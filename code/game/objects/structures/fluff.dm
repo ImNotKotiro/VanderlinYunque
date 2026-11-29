@@ -440,23 +440,23 @@
 /obj/structure/fluff/clock/examine(mob/user)
 	. = ..()
 	if(!obj_broken)
-		var/day = "... actually, WHAT dae is it?"
+		var/day = "¿Qué día es hoy?"
 		switch(GLOB.dayspassed)
 			if(1)
-				day = "Moon's dae"
+				day = "Dies Lunae"
 			if(2)
-				day = "Tiw's dae"
+				day = "Dies Martis"
 			if(3)
-				day = "Wedding's dae"
+				day = "Dies Mercurii"
 			if(4)
-				day = "Thule's dae"
+				day = "Dies Iovis"
 			if(5)
-				day = "Freyja's dae"
+				day = "Dies Veneris"
 			if(6)
-				day = "Saturn's dae"
+				day = "Dies Saturni"
 			if(7)
-				day = "Sun's dae"
-		. += "Oh no, it's [station_time_timestamp("hh:mm")] on a [day]."
+				day = "Dies Dominicus"
+		. += "Hoy es [day] y son las [station_time_timestamp("hh:mm")]."
 		// . += span_info("(Round Time: [gameTimestamp("hh:mm:ss", REALTIMEOFDAY - SSticker.round_start_irl)].)")
 
 /obj/structure/fluff/clock/CanPass(atom/movable/mover, turf/target)
@@ -505,23 +505,23 @@
 /obj/structure/fluff/wallclock/examine(mob/user)
 	. = ..()
 	if(!obj_broken)
-		var/day = "... actually, WHAT dae is it?"
+		var/day = "¿Qué día es hoy?"
 		switch(GLOB.dayspassed)
 			if(1)
-				day = "Moon's dae"
+				day = "Dies Lunae"
 			if(2)
-				day = "Tiw's dae"
+				day = "Dies Martis"
 			if(3)
-				day = "Wedding's dae"
+				day = "Dies Mercurii"
 			if(4)
-				day = "Thule's dae"
+				day = "Dies Iovis"
 			if(5)
-				day = "Freyja's dae"
+				day = "Dies Veneris"
 			if(6)
-				day = "Saturn's dae"
+				day = "Dies Saturni"
 			if(7)
-				day = "Sun's dae"
-		. += "Oh no, it's [station_time_timestamp("hh:mm")] on a [day]."
+				day = "Dies Dominicus"
+		. += "Hoy es [day] y son las [station_time_timestamp("hh:mm")]."
 		// . += span_info("(Round Time: [gameTimestamp("hh:mm:ss", REALTIMEOFDAY - SSticker.round_start_irl)].)")
 
 /obj/structure/fluff/wallclock/Initialize()
@@ -648,7 +648,7 @@
 					wrotesign = inputty
 					icon_state = "signwrote"
 			return
-	..()
+		..()
 
 /obj/structure/fluff/statue
 	name = "statue"
@@ -1052,7 +1052,7 @@
 							var/mob/living/carbon/human/H = L
 							if(H.tiredness >= 50)
 								H.apply_status_effect(/datum/status_effect/debuff/trainsleep)
-						probby = 0
+					probby = 0
 					if(L.body_position == LYING_DOWN)
 						probby = 0
 					if(GET_MOB_ATTRIBUTE_VALUE(L, STAT_INTELLIGENCE) < 3)
