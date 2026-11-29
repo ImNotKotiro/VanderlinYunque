@@ -3893,7 +3893,6 @@
 	dir = 4
 	},
 /obj/item/alch/herb/rosa,
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -4032,8 +4031,8 @@
 /obj/structure/door/viewport{
 	name = "Mercenary Hideaway"
 	},
-/obj/effect/mapping_helpers/access/keyset/town/tomb,
 /obj/effect/mapping_helpers/access/locker,
+/obj/effect/mapping_helpers/access/keyset/town/mercenary,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/merc_guild)
 "bRh" = (
@@ -7987,14 +7986,12 @@
 /turf/open/floor/woodturned,
 /area/indoors/town/keep/magician)
 "dvF" = (
-/obj/structure/chair/bench/couch/left{
-	dir = 8
-	},
 /obj/structure/rack/shelf,
 /obj/item/carvedgem/turq/figurine{
 	pixel_x = 16;
 	pixel_y = 41
 	},
+/obj/structure/chair/bench/couch/left,
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/noble_manor/blue)
 "dvQ" = (
@@ -9852,8 +9849,8 @@
 /turf/open/floor/wood,
 /area/outdoors/town)
 "ero" = (
-/obj/structure/table/wood/plain_alt,
 /obj/structure/bars/wooden_arch,
+/obj/structure/table/wood/reinforced,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/tavern)
 "ers" = (
@@ -11674,10 +11671,10 @@
 /area/indoors/town/keep/feast)
 "fgK" = (
 /obj/structure/table/wood/reinforced,
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "Steward"
 	},
+/obj/structure/bars/bent,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/steward)
 "fgN" = (
@@ -15579,6 +15576,7 @@
 /obj/item/clothing/pants/tights/colored/black,
 /obj/item/clothing/head/helmet/leather/headscarf/colored/red,
 /obj/structure/carpet/red,
+/obj/structure/closet/crate/crafted_closet,
 /turf/open/floor/herringbone,
 /area/indoors/town/noble_manor/red)
 "hat" = (
@@ -17325,7 +17323,6 @@
 /obj/structure/table/wood/counter{
 	dir = 4
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -17453,7 +17450,6 @@
 	pixel_x = -7;
 	pixel_y = 4
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -17880,8 +17876,8 @@
 /turf/open/floor/blocks/paving,
 /area/indoors/town/dwarfin)
 "iaQ" = (
-/obj/structure/bars/wooden_arch,
 /obj/structure/table/wood/plain_alt,
+/obj/structure/bars/bent,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/keep/gate)
 "iaT" = (
@@ -18820,13 +18816,13 @@
 /turf/open/floor/churchrough/rust,
 /area/indoors/shelter/bog/witch)
 "iyV" = (
-/obj/structure/bars/wooden_arch,
 /obj/structure/table/wood/reinf_long{
 	dir = 1
 	},
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "Steward"
 	},
+/obj/structure/bars/bent,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/steward)
 "izh" = (
@@ -21996,6 +21992,7 @@
 /obj/effect/decal/borderfall{
 	dir = 1
 	},
+/obj/structure/mercstatue,
 /turf/open/floor/grass/cold,
 /area/outdoors/town)
 "jWR" = (
@@ -24049,10 +24046,10 @@
 	pixel_x = -32;
 	pixel_y = 0
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "Steward"
 	},
+/obj/structure/bars/bent,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/steward)
 "kTG" = (
@@ -24198,6 +24195,14 @@
 /obj/structure/fake_machine/scomm/l,
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/keep/halls/w)
+"kWT" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8;
+	pixel_y = -1
+	},
+/obj/structure/flora/newtree/snow,
+/turf/open/floor/snow/patchy,
+/area/outdoors/town)
 "kWV" = (
 /obj/structure/door/stone{
 	name = "Cleaning Storage"
@@ -24430,9 +24435,6 @@
 /turf/open/floor/blocks/stonered/tiny,
 /area/indoors/town/clinic_large)
 "lcV" = (
-/obj/structure/table/map{
-	dir = 16
-	},
 /obj/item/carvedgem/turq/spoon{
 	pixel_x = -4;
 	pixel_y = 0
@@ -24446,6 +24448,9 @@
 	pixel_y = 0
 	},
 /obj/structure/carpet/blue,
+/obj/structure/table/map{
+	dir = 1
+	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/noble_manor/blue)
 "ldp" = (
@@ -26726,6 +26731,7 @@
 	pixel_y = -13
 	},
 /obj/structure/composter/halffull,
+/obj/item/weapon/pitchfork,
 /turf/open/floor/ruinedwood/spiral,
 /area/outdoors/town)
 "mhl" = (
@@ -28077,6 +28083,9 @@
 /obj/machinery/light/fueled/torchholder/l{
 	dir = 1
 	},
+/obj/structure/fake_machine/scomm{
+	pixel_y = -32
+	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/wilderness/gallowband/garrison)
 "mOs" = (
@@ -29390,11 +29399,8 @@
 	name = "Miscellaneous Attire"
 	},
 /obj/item/clothing/face/spectacles,
-/obj/item/clothing/face/spectacles,
 /obj/item/clothing/face/spectacles/sglasses,
 /obj/item/clothing/face/spectacles/sglasses,
-/obj/item/clothing/neck/leathercollar,
-/obj/item/clothing/neck/leathercollar,
 /obj/item/clothing/cloak/apron/maid,
 /obj/item/clothing/pants/tights/sailor,
 /obj/item/clothing/armor/leather/jacket/sea,
@@ -33711,6 +33717,10 @@
 	pixel_y = 14;
 	pixel_x = 1
 	},
+/obj/item/reagent_containers/glass/alchemical{
+	pixel_x = 2;
+	pixel_y = -4
+	},
 /turf/open/floor/metal/alt,
 /area/indoors/town/clinic_large/apothecary)
 "pol" = (
@@ -35643,11 +35653,11 @@
 /turf/open/floor/hexstone,
 /area/indoors/antag)
 "qif" = (
-/obj/structure/bars/wooden_arch,
 /obj/structure/table/wood/reinf_long,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "Steward"
 	},
+/obj/structure/bars/bent,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/steward)
 "qij" = (
@@ -37406,7 +37416,6 @@
 /obj/structure/table/wood/counter/end{
 	dir = 10
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -39732,6 +39741,7 @@
 /obj/item/clothing/cloak/raincloak/colored/blue,
 /obj/item/clothing/shirt/dress/gown/wintergown,
 /obj/item/clothing/pants/tights/colored/black,
+/obj/structure/closet/crate/crafted_closet,
 /turf/open/floor/herringbone,
 /area/indoors/town/noble_manor/blue)
 "saa" = (
@@ -40121,8 +40131,8 @@
 	name = "Mercenary Guild";
 	dir = 8
 	},
-/obj/effect/mapping_helpers/access/keyset/town/tomb,
 /obj/effect/mapping_helpers/access/locker,
+/obj/effect/mapping_helpers/access/keyset/town/mercenary,
 /turf/open/floor/wood/nosmooth,
 /area/indoors/town/merc_guild)
 "sin" = (
@@ -40527,10 +40537,8 @@
 /turf/open/floor/cobblerock,
 /area/outdoors/town)
 "ssU" = (
-/obj/structure/flora/grass/bush/wall/tundra,
-/obj/structure/fluff/railing/wood,
-/turf/open/floor/snow/patchy,
-/area/outdoors/town)
+/turf/open/openspace,
+/area/indoors/town/noble_manor/blue)
 "stl" = (
 /obj/item/storage/sack,
 /turf/open/floor/ruinedwood/spiral,
@@ -44812,11 +44820,6 @@
 	},
 /turf/open/floor/dirt,
 /area/outdoors/bog)
-"urA" = (
-/obj/effect/decal/cleanable/blood/old,
-/obj/structure/flora/newtree/snow,
-/turf/open/floor/dirt,
-/area/outdoors/town)
 "urB" = (
 /obj/structure/table/wood/large/corner{
 	dir = 5
@@ -49388,7 +49391,6 @@
 	pixel_x = -3;
 	pixel_y = -5
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -49471,7 +49473,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/carpet/blue,
 /obj/structure/table/map{
-	dir = 16
+	dir = 9
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/noble_manor/blue)
@@ -49904,9 +49906,12 @@
 /turf/open/floor/hay,
 /area/indoors/town)
 "wJK" = (
-/obj/structure/fluff/railing/wood,
-/turf/open/floor/grass,
-/area/outdoors/town)
+/obj/structure/carpet/blue,
+/obj/structure/table/map{
+	dir = 10
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/noble_manor/blue)
 "wJS" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/landmark/start/farmer{
@@ -51663,7 +51668,6 @@
 /obj/structure/table/wood/counter/end{
 	dir = 6
 	},
-/obj/structure/bars/wooden_arch,
 /obj/structure/bars/passage/shutter/open{
 	redstone_id = "bar_shutter"
 	},
@@ -118787,7 +118791,7 @@ mVp
 mVp
 ksH
 hHV
-moi
+fTI
 moi
 moi
 moi
@@ -118987,9 +118991,9 @@ jyW
 mVp
 rSq
 pNv
+fTI
 moi
-moi
-moi
+fTI
 moi
 moi
 moi
@@ -119161,9 +119165,9 @@ xMh
 eiC
 xMh
 xMh
-qSf
+kWT
 mEQ
-tjM
+hjT
 aUr
 mCD
 fGd
@@ -119191,8 +119195,8 @@ sLG
 ieL
 kNg
 kEk
+dlb
 bqc
-kEk
 sRz
 moi
 moi
@@ -119363,8 +119367,8 @@ xSx
 xMh
 xMh
 gLM
-tjM
-ssU
+meq
+aUV
 eiC
 lHQ
 fGd
@@ -119566,7 +119570,7 @@ wRM
 eiC
 eiC
 uAO
-gwf
+uAO
 eiC
 hAm
 hAm
@@ -119796,7 +119800,7 @@ sJh
 sJh
 moi
 hgv
-wJK
+dlb
 xRs
 xRs
 xRs
@@ -163406,10 +163410,10 @@ uaf
 nKd
 cOq
 skB
-urA
+cXj
 xRs
 xRs
-isz
+xMh
 gtP
 gtP
 eiC
@@ -207461,7 +207465,7 @@ crv
 crv
 dvF
 wzd
-xfU
+wJK
 jvS
 crv
 oSd
@@ -248060,7 +248064,7 @@ iIt
 iIt
 crv
 crv
-crv
+ssU
 crv
 bXB
 bXB
@@ -248261,9 +248265,9 @@ cyq
 fcQ
 fcQ
 fcQ
-fcQ
-fcQ
-fcQ
+crv
+crv
+crv
 fcQ
 fcQ
 fcQ
