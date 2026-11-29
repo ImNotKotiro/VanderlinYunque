@@ -494,23 +494,76 @@
 	resistance_flags = NONE
 
 
+/*
+ * Tarot decks
+ * The full deck contains the 56 Minor Arcana and 22 Major Arcana.
+ * The Major Arcana deck contains only the 22 Major Arcana.
+ */
+
 /obj/item/toy/cards/deck/tarot
 	name = "tarot deck"
 	desc = "The Mouthpiece of Xylix, given to mortals long ago. See fate. Never bend a corner."
-	icon_state = "deck_tarot_full"
 	deckstyle = "tarot"
+	icon_state = "deck_tarot_full"
 
 /obj/item/toy/cards/deck/tarot/populate_deck()
-	icon_state = "deck_[deckstyle]_full"
-
-	for(var/suit in list("Pentacles", "Swords", "Wands", "Cups"))
-		cards += "Ace of [suit]"
-		for(var/i in 2 to 10)
-			cards += "[i] of [suit]"
-		for(var/person in list("Page", "Knight", "Queen", "King"))
-			cards += "[person] of [suit]"
-
-	for(var/trump in list(
+	cards = list(
+		"Ace of Pentacles",
+		"2 of Pentacles",
+		"3 of Pentacles",
+		"4 of Pentacles",
+		"5 of Pentacles",
+		"6 of Pentacles",
+		"7 of Pentacles",
+		"8 of Pentacles",
+		"9 of Pentacles",
+		"10 of Pentacles",
+		"Page of Pentacles",
+		"Knight of Pentacles",
+		"Queen of Pentacles",
+		"King of Pentacles",
+		"Ace of Swords",
+		"2 of Swords",
+		"3 of Swords",
+		"4 of Swords",
+		"5 of Swords",
+		"6 of Swords",
+		"7 of Swords",
+		"8 of Swords",
+		"9 of Swords",
+		"10 of Swords",
+		"Page of Swords",
+		"Knight of Swords",
+		"Queen of Swords",
+		"King of Swords",
+		"Ace of Wands",
+		"2 of Wands",
+		"3 of Wands",
+		"4 of Wands",
+		"5 of Wands",
+		"6 of Wands",
+		"7 of Wands",
+		"8 of Wands",
+		"9 of Wands",
+		"10 of Wands",
+		"Page of Wands",
+		"Knight of Wands",
+		"Queen of Wands",
+		"King of Wands",
+		"Ace of Cups",
+		"2 of Cups",
+		"3 of Cups",
+		"4 of Cups",
+		"5 of Cups",
+		"6 of Cups",
+		"7 of Cups",
+		"8 of Cups",
+		"9 of Cups",
+		"10 of Cups",
+		"Page of Cups",
+		"Knight of Cups",
+		"Queen of Cups",
+		"King of Cups",
 		"The Fool",
 		"The Magician",
 		"The High Priestess",
@@ -519,10 +572,10 @@
 		"The Hierophant",
 		"The Lover",
 		"The Chariot",
-		"Justice",
+		"Strength",
 		"The Hermit",
 		"The Wheel of Fortune",
-		"Strength",
+		"Justice",
 		"The Hanged Man",
 		"Death",
 		"Temperance",
@@ -533,16 +586,16 @@
 		"The Sun",
 		"Judgement",
 		"The World"
-	))
-		cards += trump
+	)
 
 /obj/item/toy/cards/deck/tarot/majorarcana
-	name = "tarot deck (major arcana)"
+	name = "major arcana tarot deck"
+	desc = "The Mouthpiece of Xylix, given to mortals long ago. See fate. Never bend a corner."
+	deckstyle = "tarot"
+	icon_state = "deck_tarot_full"
 
 /obj/item/toy/cards/deck/tarot/majorarcana/populate_deck()
-	icon_state = "deck_[deckstyle]_full"
-
-	for(var/trump in list(
+	cards = list(
 		"The Fool",
 		"The Magician",
 		"The High Priestess",
@@ -551,10 +604,10 @@
 		"The Hierophant",
 		"The Lover",
 		"The Chariot",
-		"Justice",
+		"Strength",
 		"The Hermit",
 		"The Wheel of Fortune",
-		"Strength",
+		"Justice",
 		"The Hanged Man",
 		"Death",
 		"Temperance",
@@ -565,5 +618,4 @@
 		"The Sun",
 		"Judgement",
 		"The World"
-	))
-		cards += trump
+	)

@@ -5,6 +5,18 @@
 	ui_category = "Miscellaneous"
 	triumph_cost_permanent = 0
 
+/datum/loadout_item/tarot_deck
+	name = "Tarot Deck (Full)"
+	item_path = /obj/item/toy/cards/deck/tarot
+	ui_category = "Miscellaneous"
+	triumph_cost_permanent = 0
+
+/datum/loadout_item/tarot_major_arcana_deck
+	name = "Tarot Deck (Major Arcana)"
+	item_path = /obj/item/toy/cards/deck/tarot/majorarcana
+	ui_category = "Miscellaneous"
+	triumph_cost_permanent = 0
+
 /datum/loadout_item/rosa_bouquet
 	name = "Rosa Bouquet"
 	item_path = /obj/item/bouquet/rosa
