@@ -1,0 +1,24 @@
+{
+    "map_name": "Holmar Outlands",
+    "map_path": "map_files/holmar",
+    "map_file": "holmar_outland.dmm",
+	"traits": [
+        {
+            "Up": true
+        },
+        {
+            "Up": true,
+            "Down": true,
+            "Leylines": true
+        },
+        {
+            "Up": true,
+            "Down": true,
+            "Leylines": true
+        },
+        {
+            "Down": true,
+            "Leylines": true
+        }
+    ]
+}
