@@ -7065,7 +7065,7 @@
 /obj/effect/decal/borderfall{
 	dir = 1
 	},
-/turf/open/floor/blocks,
+/turf/closed/wall/mineral/stonebrick,
 /area/outdoors/town)
 "axc" = (
 /turf/closed/wall/mineral/wooddark/end{
@@ -14086,8 +14086,8 @@
 /area/under/cave)
 "aTO" = (
 /obj/machinery/light/fueled/torchholder/l,
-/turf/open/floor/naturalstone,
-/area/outdoors/town)
+/turf/open/floor/hay,
+/area/outdoors/exposed/cell)
 "aTP" = (
 /obj/structure/bed/shit,
 /obj/structure/fake_machine/scomm,
@@ -17200,6 +17200,10 @@
 /obj/structure/fluff/psycross/psydon/metal,
 /turf/open/floor/churchmarble/rust,
 /area/indoors/town/church/inquisition)
+"iSo" = (
+/obj/structure/fake_machine/scomm,
+/turf/open/floor/cobble,
+/area/outdoors/town)
 "jbk" = (
 /obj/structure/table/stone_small,
 /obj/item/clothing/head/adeptcowl,
@@ -18119,6 +18123,13 @@
 /obj/machinery/light/fueled/firebowl/standing/blue,
 /turf/open/floor/grass,
 /area/outdoors/exposed/church)
+"pMc" = (
+/obj/structure/lever/wall{
+	dir = 8;
+	redstone_id = "keepgatekybraxor"
+	},
+/turf/open/floor/hexstone,
+/area/indoors/town/keep/gate)
 "pMm" = (
 /obj/structure/flora/grass,
 /obj/structure/flora/grass/bush/wall,
@@ -19139,6 +19150,13 @@
 /obj/structure/flora/grass/bush_meagre,
 /turf/open/floor/dirt,
 /area/indoors/town/dwarfin)
+"wQC" = (
+/obj/structure/fake_machine/scomm{
+	pixel_x = 32;
+	pixel_y = 0
+	},
+/turf/open/floor/hay,
+/area/outdoors/exposed/cell)
 "wQJ" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/inqarticles/tallowpot,
@@ -19263,8 +19281,8 @@
 /area/outdoors/town)
 "xzG" = (
 /obj/machinery/light/fueled/torchholder/r,
-/turf/open/floor/naturalstone,
-/area/outdoors/town)
+/turf/open/floor/hay,
+/area/outdoors/exposed/cell)
 "xAr" = (
 /obj/structure/fluff/walldeco/church/line{
 	dir = 1
@@ -27924,9 +27942,9 @@ aDQ
 pul
 aqn
 akm
-adJ
+aJj
 aTO
-acg
+adJ
 acg
 aMl
 aMl
@@ -28067,9 +28085,9 @@ aJj
 aJj
 aVs
 xmV
+aJj
+aJj
 aBx
-acg
-acg
 acg
 abk
 abk
@@ -28210,9 +28228,9 @@ aJj
 aDu
 aiF
 xmV
-adJ
+wQC
 xzG
-acg
+adJ
 acg
 abk
 abk
@@ -47517,7 +47535,7 @@ aWc
 aWc
 aMt
 aKd
-ags
+pMc
 afz
 aHH
 anU
@@ -49767,7 +49785,7 @@ apD
 asj
 ahv
 axa
-aFn
+iSo
 abY
 amh
 anU
