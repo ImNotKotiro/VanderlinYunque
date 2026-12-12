@@ -2129,11 +2129,9 @@
 /turf/open/floor/churchrough,
 /area/indoors/town/church)
 "agY" = (
-/obj/structure/window/solid,
-/obj/structure/bars/passage/shutter/open{
-	redstone_id = "merchantShutters"
-	},
-/turf/open/floor/carpet/green,
+/obj/structure/bed/inn/double,
+/obj/item/bedsheet/fabric_double,
+/turf/open/floor/carpet/stellar,
 /area/indoors/town/shop)
 "agZ" = (
 /obj/structure/closet/crate/drawer,
@@ -5197,6 +5195,7 @@
 /area/indoors/town/keep/gate)
 "aqT" = (
 /obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/rope/chain,
 /turf/open/floor/dirt,
 /area/outdoors/town)
 "aqU" = (
@@ -5987,9 +5986,6 @@
 /obj/structure/door/viewport{
 	dir = 1
 	},
-/obj/structure/bars/passage/shutter/open{
-	redstone_id = "merchantShutters"
-	},
 /turf/open/floor/wood,
 /area/indoors/town/shop)
 "atu" = (
@@ -6777,7 +6773,9 @@
 /turf/open/floor/metal/barograte,
 /area/indoors/town/clocktower)
 "avY" = (
-/obj/structure/door/fancy,
+/obj/structure/door/fancy{
+	name = "Hand's room"
+	},
 /obj/effect/mapping_helpers/access/keyset/manor/hand,
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/herringbone,
@@ -7305,13 +7303,13 @@
 /turf/closed/wall/mineral/stone/window,
 /area/indoors/town/keep/gate)
 "axT" = (
-/obj/structure/door/window{
-	name = "Smithy and Tailor"
-	},
 /obj/effect/mapping_helpers/access/keyset/town/smith{
 	accesses = list("blacksmith","tailor")
 	},
 /obj/effect/mapping_helpers/access/locker,
+/obj/structure/door/viewport{
+	name = "Smithy and Tailor"
+	},
 /turf/open/floor/wood,
 /area/indoors/town)
 "axU" = (
@@ -7742,6 +7740,9 @@
 "azv" = (
 /obj/structure/window/solid,
 /obj/structure/bars/passage/shutter/open{
+	redstone_id = "merchantShutters"
+	},
+/obj/structure/bars/passage/shutter{
 	redstone_id = "merchantShutters"
 	},
 /turf/open/floor/wood,
@@ -10857,18 +10858,12 @@
 /turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/clocktower)
 "aJO" = (
-/obj/structure/bars/bent,
-/obj/structure/table/wood/counter{
-	dir = 4
+/obj/machinery/light/fueled/wallfire/candle{
+	pixel_x = 32;
+	pixel_y = 0
 	},
-/obj/structure/bars/passage/shutter/open{
-	redstone_id = "stewardshutter"
-	},
-/obj/structure/bars/passage/shutter{
-	redstone_id = "stewardshutter"
-	},
-/turf/open/floor/wood,
-/area/indoors/town/steward)
+/turf/open/floor/tile/bath,
+/area/indoors/town/tavern)
 "aJP" = (
 /obj/structure/fake_machine/scomm,
 /turf/open/floor/blocks/stonered/tiny,
@@ -12544,10 +12539,10 @@
 "aPb" = (
 /obj/structure/table/wood,
 /obj/structure/bars/bent,
-/obj/structure/bars/passage/shutter/open{
+/obj/structure/fluff/celebration/flags,
+/obj/structure/bars/passage/shutter{
 	redstone_id = "merchantShutters"
 	},
-/obj/structure/fluff/celebration/flags,
 /turf/open/floor/wood,
 /area/indoors/town/shop)
 "aPc" = (
@@ -12872,6 +12867,9 @@
 /obj/structure/window/openclose,
 /obj/structure/curtain/purplecurtain/dir,
 /obj/structure/bars,
+/obj/structure/bars/passage/shutter{
+	redstone_id = "Mostrador"
+	},
 /turf/open/floor/wood,
 /area/indoors/town)
 "aQe" = (
@@ -13816,6 +13814,9 @@
 /area/indoors/town)
 "aTc" = (
 /obj/structure/window/solid,
+/obj/structure/bars/passage/shutter{
+	redstone_id = "merchantShutters"
+	},
 /turf/open/floor/carpet/green,
 /area/indoors/town/shop)
 "aTd" = (
@@ -14870,9 +14871,6 @@
 /area/outdoors/town)
 "aWp" = (
 /obj/structure/bars/bent,
-/obj/structure/bars/passage/shutter/open{
-	redstone_id = "stewardshutter"
-	},
 /obj/structure/bars/passage/shutter{
 	redstone_id = "stewardshutter"
 	},
@@ -16875,6 +16873,10 @@
 	},
 /obj/item/reagent_containers/glass/bucket/wooden/alter{
 	pixel_x = -8
+	},
+/obj/machinery/light/fueled/wallfire/candle{
+	pixel_x = -32;
+	pixel_y = 0
 	},
 /turf/open/floor/tile/bath,
 /area/indoors/town/tavern)
@@ -46359,7 +46361,7 @@ aAE
 aAE
 aJD
 aWp
-aJO
+aYM
 aAE
 amV
 aos
@@ -52206,7 +52208,7 @@ aVh
 azp
 aue
 aue
-agY
+aTc
 att
 ary
 ary
@@ -72083,7 +72085,7 @@ anU
 anU
 anU
 auR
-als
+agY
 als
 akP
 aoj
@@ -92963,7 +92965,7 @@ aIQ
 axV
 epm
 aTo
-aTo
+aJO
 aTo
 rlx
 aMn
