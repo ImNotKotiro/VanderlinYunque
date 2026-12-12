@@ -1429,6 +1429,7 @@
 	pixel_y = 7
 	},
 /obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/fishing/lure/meat,
 /turf/open/floor/ruinedwood/alt,
 /area/outdoors/town)
 "aeC" = (
@@ -3313,6 +3314,7 @@
 	pixel_y = 7
 	},
 /obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/fishing/hook/thorn,
 /turf/open/floor/ruinedwood/darker,
 /area/outdoors/town)
 "ale" = (
@@ -7504,6 +7506,7 @@
 	dir = 8
 	},
 /obj/structure/closet/crate/crafted_closet/inn/chest,
+/obj/item/fishing/hook/iron,
 /turf/open/floor/ruinedwood/darker,
 /area/outdoors/town)
 "ayE" = (
@@ -8212,6 +8215,7 @@
 	dir = 8
 	},
 /obj/structure/closet/crate/chest/wicker,
+/obj/item/fishing/line,
 /turf/open/floor/ruinedwood/darker,
 /area/outdoors/town)
 "aAV" = (
@@ -8588,6 +8592,7 @@
 	dir = 8
 	},
 /obj/structure/closet/crate/crafted_closet/inn/chest,
+/obj/item/rope,
 /turf/open/floor/ruinedwood/alt,
 /area/outdoors/town)
 "aCm" = (
@@ -10584,7 +10589,6 @@
 "aIS" = (
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/storage/sack,
-/obj/item/coin/copper/pile,
 /obj/item/rope,
 /turf/open/floor/cobble/mossy,
 /area/outdoors/town)
@@ -10594,6 +10598,7 @@
 "aIU" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/fishing/lure/gray,
 /turf/open/floor/ruinedwood/darker,
 /area/outdoors/town)
 "aIV" = (
@@ -13861,6 +13866,7 @@
 /obj/structure/closet/crate/chest/crate,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/item/fishing/lure/daisy_chain,
 /turf/open/floor/wood,
 /area/indoors/town)
 "aTm" = (
@@ -13872,7 +13878,7 @@
 /area/indoors/town/clinic_large)
 "aTo" = (
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "aTp" = (
 /obj/structure/door{
 	name = "Sacristy"
@@ -15983,6 +15989,7 @@
 "aZY" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
 /turf/open/floor/ruinedwood/alt,
 /area/outdoors/town)
 "aZZ" = (
@@ -16537,7 +16544,7 @@
 /obj/item/bedsheet/cloth,
 /obj/structure/mirror,
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "evX" = (
 /obj/structure/flora/grass/bush/wall,
 /obj/structure/fluff/railing/wood{
@@ -16687,7 +16694,7 @@
 	dir = 8
 	},
 /turf/open/floor/wood,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "ftk" = (
 /mob/living/simple_animal/hostile/retaliate/cow,
 /turf/open/floor/twig,
@@ -16870,7 +16877,7 @@
 	pixel_x = -8
 	},
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "gtS" = (
 /obj/structure/flora/grass,
 /obj/structure/fluff/railing/wood{
@@ -16922,7 +16929,7 @@
 	pixel_y = 11
 	},
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "gUX" = (
 /obj/structure/chair/stool,
 /obj/machinery/light/fueled/wallfire/candle,
@@ -16935,7 +16942,7 @@
 /area/indoors/town/church/inquisition)
 "hdY" = (
 /turf/open/water/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "hjg" = (
 /obj/structure/closet/crate/chest/neu_iron{
 	name = "prisoner chest";
@@ -17258,15 +17265,6 @@
 /obj/structure/bookcase/random/legends,
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/church/inquisition)
-"jzj" = (
-/obj/structure/window/openclose{
-	dir = 8
-	},
-/obj/structure/curtain/bounty/dir{
-	dir = 8
-	},
-/turf/open/floor/wood,
-/area/outdoors/town/roofs)
 "jBK" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/open/floor/grass,
@@ -17332,11 +17330,11 @@
 "kmN" = (
 /obj/structure/chair/bench/couch/lord_secondary,
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "koh" = (
 /obj/structure/chair/stool/bar,
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "kss" = (
 /obj/structure/fermentation_keg/water,
 /turf/open/floor/tile/brownbrick,
@@ -17383,6 +17381,16 @@
 	},
 /turf/open/floor/tile/brownbrick,
 /area/indoors/town/merc_guild)
+"kKZ" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/fishing/lure/led,
+/turf/open/floor/ruinedwood/alt,
+/area/outdoors/town)
 "kMC" = (
 /turf/open/openspace,
 /area/under/cave)
@@ -17448,10 +17456,6 @@
 /obj/structure/flora/newtree,
 /turf/open/floor/dirt,
 /area/outdoors/farm)
-"lsK" = (
-/obj/structure/curtain/bounty/dir,
-/turf/closed/wall/mineral/wood/window,
-/area/outdoors/town/roofs)
 "lzp" = (
 /obj/structure/closet/crate/chest/wicker,
 /obj/item/reagent_containers/glass/bowl,
@@ -17529,6 +17533,14 @@
 "lTy" = (
 /obj/effect/spawner/traveltile_spawner/horizontal/bandit,
 /turf/open/floor/dirt,
+/area/outdoors/town)
+"lUS" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/closet/crate/crafted_closet/inn/chest,
+/obj/item/fishing/hook/deluxe,
+/turf/open/floor/ruinedwood/alt,
 /area/outdoors/town)
 "lVi" = (
 /obj/item/reagent_containers/glass/bucket/wooden,
@@ -17712,6 +17724,14 @@
 /obj/structure/flora/grass/bush/wall,
 /turf/open/floor/grass,
 /area/outdoors/exposed/church)
+"mKm" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/closet/crate/chest/wicker,
+/obj/item/fishing/line/bobber,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/town)
 "mMU" = (
 /obj/structure/fluff/signage{
 	name = "Basin - EAST";
@@ -18097,6 +18117,11 @@
 /obj/machinery/light/fueled/firebowl/standing/blue,
 /turf/open/floor/grass,
 /area/outdoors/exposed/church)
+"pMm" = (
+/obj/structure/flora/grass,
+/obj/structure/flora/grass/bush/wall,
+/turf/open/floor/cobblerock,
+/area/outdoors/town)
 "pNL" = (
 /turf/open/floor/blocks/newstone/alt,
 /area/outdoors/exposed/church)
@@ -18265,7 +18290,7 @@
 	pixel_y = 9
 	},
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "qGT" = (
 /obj/structure/fluff/walldeco/wantedposter/r{
 	pixel_y = 33;
@@ -18358,7 +18383,7 @@
 	},
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/wood,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "rlW" = (
 /obj/structure/fermentation_keg/water,
 /turf/open/floor/tile,
@@ -18497,12 +18522,6 @@
 /obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/tile/brownbrick,
 /area/indoors/town/merc_guild)
-"sAh" = (
-/obj/structure/stairs{
-	dir = 1
-	},
-/turf/open/floor/wood,
-/area/outdoors/town/roofs)
 "sBM" = (
 /obj/structure/window/stained/yellow,
 /turf/open/floor/church,
@@ -18630,7 +18649,7 @@
 	},
 /obj/structure/chair/stool/bar,
 /turf/open/floor/tile/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "tuY" = (
 /obj/structure/trophy/deer{
 	pixel_y = 0;
@@ -18660,7 +18679,7 @@
 	dir = 4
 	},
 /turf/open/water/bath,
-/area/outdoors/town/roofs)
+/area/indoors/town/tavern)
 "tFa" = (
 /obj/structure/fluff/nest{
 	name = "patch of straw"
@@ -18934,9 +18953,6 @@
 	},
 /turf/open/floor/blocks,
 /area/indoors/town/merc_guild)
-"vwg" = (
-/turf/closed/wall/mineral/wood/window,
-/area/outdoors/town/roofs)
 "vya" = (
 /obj/structure/flora/newtree,
 /obj/structure/fluff/railing/wood,
@@ -19342,15 +19358,6 @@
 /obj/structure/chair/stool,
 /turf/open/floor/dirt,
 /area/outdoors/farm)
-"yex" = (
-/obj/structure/window/openclose{
-	dir = 4
-	},
-/obj/structure/curtain/bounty/dir{
-	dir = 4
-	},
-/turf/open/floor/wood,
-/area/outdoors/town/roofs)
 "yeP" = (
 /obj/machinery/light/fueled/wallfire/candle/blue,
 /turf/open/floor/church,
@@ -52047,7 +52054,7 @@ azp
 awB
 aUn
 aBR
-aXY
+pMm
 aIS
 aXY
 aRE
@@ -52175,9 +52182,9 @@ aKF
 aGR
 ahU
 aaO
-aCl
+lUS
 ayD
-aAU
+mKm
 ahU
 aaO
 aUn
@@ -52193,7 +52200,7 @@ aVE
 aRE
 ake
 aUd
-aUn
+ake
 awB
 aVh
 azp
@@ -52453,7 +52460,7 @@ anU
 anU
 anU
 anU
-aeA
+kKZ
 aQv
 atb
 avt
@@ -92238,13 +92245,13 @@ aIQ
 aIQ
 aIQ
 aIQ
-aEZ
-aEZ
-yex
-aEZ
-yex
-aEZ
-aEZ
+axV
+axV
+alW
+axV
+alW
+axV
+axV
 avw
 avw
 avw
@@ -92381,13 +92388,13 @@ aIQ
 aIQ
 aIQ
 aIQ
-aEZ
+axV
 gUr
 aTo
 gqG
 hdY
 hdY
-aEZ
+axV
 avw
 avw
 avw
@@ -92524,13 +92531,13 @@ aIQ
 aIQ
 aIQ
 aIQ
-lsK
+aeJ
 kmN
 aTo
 tpd
 tBE
 hdY
-aEZ
+axV
 avw
 avw
 avw
@@ -92667,15 +92674,15 @@ aIQ
 aIQ
 aIQ
 aIQ
-aEZ
+axV
 qGp
 aTo
 aTo
 koh
-aEZ
-aEZ
-aEZ
-aEZ
+axV
+axV
+axV
+axV
 avw
 avw
 avw
@@ -92810,15 +92817,15 @@ aIQ
 aIQ
 aIQ
 aIQ
-lsK
+aeJ
 aTo
 aTo
 aTo
 aTo
 rlx
 fre
-aIQ
-vwg
+aSE
+aIb
 avw
 avw
 avw
@@ -92953,15 +92960,15 @@ aIQ
 aIQ
 aIQ
 aIQ
-aEZ
+axV
 epm
 aTo
 aTo
 aTo
 rlx
-sAh
-aIQ
-vwg
+aMn
+aSE
+aIb
 avw
 avw
 avw
@@ -93096,15 +93103,15 @@ aIQ
 aIQ
 aIQ
 aIQ
-aEZ
-aEZ
-jzj
-aEZ
-jzj
-aEZ
-aEZ
-aEZ
-aEZ
+axV
+axV
+aUI
+axV
+aUI
+axV
+axV
+axV
+axV
 avw
 avw
 avw
@@ -112838,8 +112845,8 @@ avw
 avw
 avw
 avw
-aIQ
-aIQ
+avw
+avw
 aIQ
 aIQ
 aIQ
@@ -112980,9 +112987,9 @@ avw
 avw
 avw
 avw
-aIQ
-aIQ
-aIQ
+avw
+avw
+avw
 aIQ
 aIQ
 aIQ
@@ -113123,9 +113130,9 @@ avw
 avw
 avw
 avw
-aIQ
-aIQ
-aIQ
+avw
+avw
+avw
 aIQ
 aIQ
 aIQ
@@ -113266,9 +113273,9 @@ avw
 avw
 avw
 avw
-aIQ
-aIQ
-aIQ
+avw
+avw
+avw
 aIQ
 aIQ
 aIQ
