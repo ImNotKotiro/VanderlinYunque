@@ -15,6 +15,7 @@ endmap
 
 
 map blueveil
+    default
     maxplayers 40
     votable
 endmap
