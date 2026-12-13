@@ -5973,7 +5973,8 @@
 /obj/effect/mapping_helpers/access/keyset/town/merchant,
 /obj/effect/mapping_helpers/access/locker,
 /obj/structure/door/viewport{
-	dir = 1
+	dir = 8;
+	name = "Merchant"
 	},
 /turf/open/floor/wood,
 /area/indoors/town/shop)
@@ -10837,7 +10838,8 @@
 /area/outdoors/town)
 "aJD" = (
 /obj/structure/door/viewport{
-	dir = 8
+	dir = 8;
+	name = "Merchant"
 	},
 /obj/effect/mapping_helpers/access/keyset/manor/steward,
 /obj/effect/mapping_helpers/access/locker,
