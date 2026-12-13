@@ -1660,6 +1660,8 @@
 /area/indoors/town/orphanage)
 "afo" = (
 /obj/structure/door,
+/obj/effect/mapping_helpers/access/keyset/manor/servant,
+/obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/wood,
 /area/indoors/town/keep/basement)
 "afp" = (
@@ -4737,6 +4739,8 @@
 /area/indoors/town)
 "aps" = (
 /obj/structure/door,
+/obj/effect/mapping_helpers/access/locker,
+/obj/effect/mapping_helpers/access/keyset/manor/servant,
 /turf/open/floor/blocks,
 /area/indoors/town/keep/servant)
 "apt" = (
