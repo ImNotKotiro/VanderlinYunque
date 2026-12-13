@@ -404,7 +404,6 @@
 /area/outdoors/town)
 "abp" = (
 /obj/structure/bed/hay,
-/obj/item/storage/sack,
 /turf/open/floor/greenstone,
 /area/under/town/sewer)
 "abq" = (
@@ -5357,7 +5356,6 @@
 /area/indoors/town/clinic_large/apothecary)
 "arq" = (
 /obj/structure/bed/sleepingbag,
-/obj/item/storage/sack,
 /turf/open/floor/dirt/road,
 /area/under/town/sewer)
 "arr" = (
@@ -7359,8 +7357,8 @@
 /turf/open/floor/blocks/stonered/tiny,
 /area/indoors/town/clinic_large)
 "aya" = (
-/obj/item/storage/sack,
-/turf/open/floor/greenstone,
+/obj/machinery/light/fueled/campfire,
+/turf/open/floor/cobble,
 /area/under/town/sewer)
 "ayb" = (
 /obj/machinery/light/fueled/wallfire/candle/lamp,
@@ -16233,10 +16231,6 @@
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/cobblerock,
 /area/indoors/town/merc_guild)
-"cCG" = (
-/obj/structure/inert_bonepile,
-/turf/open/floor/naturalstone,
-/area/under/town/sewer)
 "cDg" = (
 /obj/structure/chair/wood/alt/chair_noble/purple{
 	dir = 2
@@ -16634,6 +16628,11 @@
 /obj/structure/mirror,
 /turf/open/floor/tile/bath,
 /area/indoors/town/tavern)
+"euQ" = (
+/obj/effect/decal/cleanable/generic,
+/obj/structure/bed/shit,
+/turf/open/floor/cobble,
+/area/under/town/sewer)
 "evX" = (
 /obj/structure/flora/grass/bush/wall,
 /obj/structure/fluff/railing/wood{
@@ -17116,6 +17115,10 @@
 /obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/wood,
 /area/indoors/town/church)
+"gYY" = (
+/obj/structure/well,
+/turf/open/floor/dirt,
+/area/under/town/sewer)
 "gZi" = (
 /obj/structure/closet/crate/drawer,
 /obj/machinery/light/fueled/wallfire/candle/blue,
@@ -17303,8 +17306,12 @@
 /turf/open/floor/grass,
 /area/outdoors/town)
 "hZh" = (
-/obj/item/fertilizer/bone_meal,
-/turf/open/floor/cobblerock,
+/obj/structure/table/wood/plain_alt,
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_x = -5;
+	pixel_y = 4
+	},
+/turf/open/floor/cobble,
 /area/under/town/sewer)
 "iav" = (
 /obj/machinery/light/fueled/torchholder/l,
@@ -17348,6 +17355,13 @@
 /obj/effect/landmark/start/absolver,
 /turf/open/floor/churchmarble/purple,
 /area/indoors/town/church/inquisition)
+"ikd" = (
+/obj/item/reagent_containers/glass/bucket/wooden{
+	pixel_x = -5;
+	pixel_y = 12
+	},
+/turf/open/floor/dirt,
+/area/under/town/sewer)
 "ilO" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/water/ocean,
@@ -17698,9 +17712,17 @@
 /obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/churchmarble,
 /area/indoors/town/church)
+"kXn" = (
+/obj/item/fertilizer/bone_meal,
+/turf/open/floor/cobblerock,
+/area/under/town/sewer)
 "kYA" = (
 /obj/structure/plasticflaps,
 /turf/open/water/sewer,
+/area/under/town/sewer)
+"kYG" = (
+/obj/structure/chair/stool,
+/turf/open/floor/cobble,
 /area/under/town/sewer)
 "kYZ" = (
 /obj/structure/bed/shit,
@@ -19025,6 +19047,11 @@
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/churchrough,
 /area/indoors/town/church)
+"shX" = (
+/obj/structure/closet/crate/chest/old_crate,
+/obj/item/natural/cloth,
+/turf/open/floor/dirt/road,
+/area/under/town/sewer)
 "siY" = (
 /turf/open/floor/naturalstone,
 /area/under/town/sewer)
@@ -19131,6 +19158,10 @@
 /obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/church)
+"tfZ" = (
+/obj/structure/inert_bonepile,
+/turf/open/floor/naturalstone,
+/area/under/town/sewer)
 "ths" = (
 /obj/structure/dryclothes,
 /turf/open/floor/ruinedwood/darker,
@@ -19647,6 +19678,14 @@
 "vDM" = (
 /turf/open/floor/cobble,
 /area/outdoors/exposed/church)
+"vEx" = (
+/obj/structure/table/wood/plain_alt,
+/obj/item/reagent_containers/food/snacks/hardtack{
+	pixel_x = 4;
+	pixel_y = 6
+	},
+/turf/open/floor/cobble,
+/area/under/town/sewer)
 "vGf" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/structure/fluff/railing/wood{
@@ -23917,7 +23956,7 @@ aOU
 siY
 dUV
 siY
-cCG
+tfZ
 siY
 ajK
 aoy
@@ -24496,7 +24535,7 @@ aOU
 aOU
 aOU
 igh
-hZh
+kXn
 pZH
 siY
 aOU
@@ -33131,8 +33170,8 @@ aOU
 aOU
 ans
 aOI
-awC
-ayv
+aLb
+aya
 ayv
 ayv
 ayv
@@ -33273,7 +33312,7 @@ aMC
 aOU
 ans
 ans
-aaA
+euQ
 agR
 ayv
 ayv
@@ -33368,7 +33407,7 @@ aTN
 aOU
 ans
 aZC
-aya
+aIJ
 aKD
 aIJ
 agA
@@ -33413,13 +33452,13 @@ aPy
 aPy
 aPy
 aMC
+shX
 aoM
-aoM
-avh
+ikd
 ayv
-awC
 ayv
-awC
+hZh
+kYG
 aIJ
 avh
 aIJ
@@ -33557,12 +33596,12 @@ aPy
 aUW
 aMC
 agA
-avh
+gYY
 aIJ
 ayv
-ayv
-aBw
-ayv
+kYG
+vEx
+kYG
 avh
 aIJ
 aoM
@@ -33705,7 +33744,7 @@ avh
 ayv
 awC
 ayv
-ayv
+aBw
 ajK
 aac
 ajK
