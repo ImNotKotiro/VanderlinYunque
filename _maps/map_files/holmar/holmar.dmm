@@ -2972,7 +2972,7 @@
 /area/indoors/town/clinic_large/apothecary)
 "ajR" = (
 /obj/structure/window/solid,
-/turf/closed/basic,
+/turf/open/floor/churchmarble,
 /area/indoors/town/clinic_large)
 "ajS" = (
 /obj/structure/fake_machine/mail/l,
@@ -74317,7 +74317,7 @@ aHu
 aSl
 aSl
 aSl
-aGp
+ajR
 anU
 anU
 anU
@@ -74460,7 +74460,7 @@ aHu
 aSl
 aSl
 aSl
-aGp
+ajR
 anU
 anU
 anU
