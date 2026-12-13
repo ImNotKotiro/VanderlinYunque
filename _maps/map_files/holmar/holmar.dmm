@@ -4436,21 +4436,6 @@
 /obj/structure/flora/grass/bush/wall/tall,
 /turf/open/floor/grass,
 /area/outdoors/town)
-"aot" = (
-/obj/structure/fluff/railing/border{
-	dir = 1
-	},
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/obj/item/ore/tin,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "aou" = (
 /obj/structure/fluff/railing/border{
 	dir = 4
@@ -4829,13 +4814,6 @@
 "apH" = (
 /turf/open/openspace,
 /area/indoors/town/keep/jester)
-"apI" = (
-/obj/machinery/light/fueled/wallfire/candle/blue{
-	pixel_y = -32
-	},
-/obj/structure/closet/crate/crafted_closet/inn/chest,
-/turf/open/floor/ruinedwood,
-/area/indoors/town)
 "apJ" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/open/floor/dirt,
@@ -4985,14 +4963,6 @@
 	},
 /turf/open/floor/cobblerock,
 /area/outdoors/town/roofs)
-"aql" = (
-/obj/structure/closet/crate/chest/old_crate,
-/obj/machinery/light/fueled/wallfire/candle/blue{
-	pixel_x = 32;
-	pixel_y = 0
-	},
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "aqm" = (
 /obj/effect/decal/cleanable/debris/stone,
 /turf/open/floor/wood,
@@ -6509,31 +6479,6 @@
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/metal/barograte,
 /area/under/town/sewer)
-"avf" = (
-/obj/structure/fluff/railing/border{
-	dir = 8
-	},
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/small,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/obj/item/grown/log/tree/stick,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "avg" = (
 /obj/structure/fluff/railing/border{
 	dir = 1
@@ -6805,29 +6750,6 @@
 "awk" = (
 /turf/closed/wall/mineral/decorstone,
 /area/outdoors/town/roofs)
-"awl" = (
-/obj/structure/fluff/railing/border{
-	dir = 9
-	},
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "awm" = (
 /turf/open/floor/cobblerock,
 /area/outdoors/town/roofs)
@@ -7506,11 +7428,6 @@
 /obj/item/reagent_containers/glass/bottle,
 /turf/open/floor/naturalstone,
 /area/under/cave)
-"ayC" = (
-/obj/item/ore/silver,
-/obj/item/ore/silver,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "ayD" = (
 /obj/structure/fluff/railing/wood{
 	dir = 8
@@ -7735,20 +7652,6 @@
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/outdoors/town)
-"azr" = (
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/obj/item/ore/coal,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "azs" = (
 /turf/closed/wall/mineral/wooddark/end,
 /area/indoors/town)
@@ -9167,10 +9070,6 @@
 	dir = 8
 	},
 /turf/closed/wall/mineral/wood/window,
-/area/indoors/town)
-"aEe" = (
-/obj/structure/closet/crate/crafted_closet/inn/chest,
-/turf/open/floor/herringbone,
 /area/indoors/town)
 "aEf" = (
 /obj/structure/fluff/railing/wood{
@@ -16015,6 +15914,12 @@
 "brw" = (
 /turf/open/floor/tile/brownbrick,
 /area/indoors/town/merc_guild)
+"bsP" = (
+/obj/structure/fluff/railing/border{
+	dir = 8
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "buD" = (
 /turf/open/floor/ruinedwood,
 /area/under/town/sewer)
@@ -16084,15 +15989,6 @@
 	},
 /turf/open/floor/tile/brownbrick,
 /area/indoors/town/merc_guild)
-"bLN" = (
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/obj/item/ore/iron,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "bOd" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/open/floor/grass,
@@ -16615,6 +16511,105 @@
 	},
 /turf/open/floor/herringbone,
 /area/indoors/town/church)
+"ejx" = (
+/obj/structure/closet/crate/chest/neu_iron{
+	name = "iron ore crate";
+	desc = "Iron ore for the smelter. The smithy goes through it fast."
+	},
+/obj/item/ore/iron{
+	pixel_x = 0;
+	pixel_y = -2
+	},
+/obj/item/ore/iron{
+	pixel_x = -3;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = -1;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = -4;
+	pixel_y = 7
+	},
+/obj/item/ore/iron{
+	pixel_x = -1;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = -3;
+	pixel_y = -4
+	},
+/obj/item/ore/iron{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/obj/item/ore/iron{
+	pixel_x = -2;
+	pixel_y = 5
+	},
+/obj/item/ore/iron{
+	pixel_x = 1;
+	pixel_y = -6
+	},
+/obj/item/ore/iron{
+	pixel_x = 5;
+	pixel_y = -4
+	},
+/obj/item/ore/iron{
+	pixel_x = -8;
+	pixel_y = -2
+	},
+/obj/item/ore/iron{
+	pixel_x = -4;
+	pixel_y = -5
+	},
+/obj/item/ore/iron{
+	pixel_x = 0;
+	pixel_y = 7
+	},
+/obj/item/ore/iron{
+	pixel_x = 6;
+	pixel_y = 5
+	},
+/obj/item/ore/iron{
+	pixel_x = 5;
+	pixel_y = -4
+	},
+/obj/item/ore/iron{
+	pixel_x = 0;
+	pixel_y = -1
+	},
+/obj/item/ore/iron{
+	pixel_x = -1;
+	pixel_y = 1
+	},
+/obj/item/ore/iron{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = 3;
+	pixel_y = 8
+	},
+/obj/item/ore/iron{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = 2;
+	pixel_y = 4
+	},
+/obj/item/ore/iron{
+	pixel_x = -5;
+	pixel_y = -1
+	},
+/obj/item/ore/iron{
+	pixel_x = 0;
+	pixel_y = 5
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "ejD" = (
 /obj/structure/dungeon_elevator,
 /turf/open/openspace,
@@ -17225,6 +17220,92 @@
 	},
 /turf/open/floor/churchrough,
 /area/indoors/town/church)
+"hxl" = (
+/obj/machinery/light/fueled/wallfire/candle/blue{
+	pixel_y = -32
+	},
+/obj/structure/closet/crate/chest/wicker{
+	name = "firewood crate";
+	desc = "Logs and kindling for the hearth."
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -3;
+	pixel_y = 6
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -5;
+	pixel_y = 8
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -1;
+	pixel_y = -4
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -6;
+	pixel_y = 0
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -7;
+	pixel_y = 1
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = 2;
+	pixel_y = 4
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -8;
+	pixel_y = -4
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = 1;
+	pixel_y = -5
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = 5;
+	pixel_y = -2
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = 0;
+	pixel_y = 3
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = -6;
+	pixel_y = 1
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = 8;
+	pixel_y = -1
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = -7;
+	pixel_y = -6
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = 2;
+	pixel_y = -1
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = -4;
+	pixel_y = 1
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = 8;
+	pixel_y = 7
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/obj/item/grown/log/tree/stick{
+	pixel_x = -2;
+	pixel_y = -2
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town)
 "hys" = (
 /obj/machinery/light/fueled/wallfire/candle{
 	pixel_y = -32
@@ -17652,6 +17733,65 @@
 /obj/item/storage/sack,
 /turf/open/floor/hay,
 /area/indoors/soilsons)
+"kHn" = (
+/obj/machinery/light/fueled/wallfire/candle/blue{
+	pixel_x = 32;
+	pixel_y = 0
+	},
+/obj/structure/closet/crate/chest/wickertrunk/red{
+	name = "copper ore crate";
+	desc = "Copper ore, for bronze and fittings."
+	},
+/obj/item/ore/copper{
+	pixel_x = -1;
+	pixel_y = 3
+	},
+/obj/item/ore/copper{
+	pixel_x = -1;
+	pixel_y = 8
+	},
+/obj/item/ore/copper{
+	pixel_x = -2;
+	pixel_y = 5
+	},
+/obj/item/ore/copper{
+	pixel_x = 3;
+	pixel_y = -4
+	},
+/obj/item/ore/copper{
+	pixel_x = -6;
+	pixel_y = 0
+	},
+/obj/item/ore/copper{
+	pixel_x = 6;
+	pixel_y = 0
+	},
+/obj/item/ore/copper{
+	pixel_x = -8;
+	pixel_y = 5
+	},
+/obj/item/ore/copper{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/obj/item/ore/copper{
+	pixel_x = -7;
+	pixel_y = -3
+	},
+/obj/item/ore/copper{
+	pixel_x = -4;
+	pixel_y = 1
+	},
+/obj/item/ore/copper{
+	pixel_x = 6;
+	pixel_y = 4
+	},
+/obj/item/ore/copper{
+	pixel_x = 0;
+	pixel_y = -4
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "kKM" = (
 /obj/structure/table/wood/plain_alt,
 /obj/item/kitchen/rollingpin{
@@ -17680,6 +17820,49 @@
 "kMC" = (
 /turf/open/openspace,
 /area/under/cave)
+"kSo" = (
+/obj/structure/closet/crate/chest/wickertrunk/blue{
+	name = "tin ore crate";
+	desc = "Tin ore, to alloy with copper into bronze."
+	},
+/obj/item/ore/tin{
+	pixel_x = 5;
+	pixel_y = 5
+	},
+/obj/item/ore/tin{
+	pixel_x = 0;
+	pixel_y = 8
+	},
+/obj/item/ore/tin{
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/obj/item/ore/tin{
+	pixel_x = 3;
+	pixel_y = 2
+	},
+/obj/item/ore/tin{
+	pixel_x = -4;
+	pixel_y = 8
+	},
+/obj/item/ore/tin{
+	pixel_x = -1;
+	pixel_y = 5
+	},
+/obj/item/ore/tin{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/obj/item/ore/tin{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/obj/item/ore/tin{
+	pixel_x = -7;
+	pixel_y = -1
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "kTz" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/grass,
@@ -18944,6 +19127,12 @@
 	},
 /turf/open/floor/herringbone,
 /area/indoors/town/church)
+"rvF" = (
+/obj/structure/fluff/railing/border{
+	dir = 9
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "rxY" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/church,
@@ -19128,6 +19317,12 @@
 	},
 /turf/open/floor/churchmarble/purple,
 /area/indoors/town/church/inquisition)
+"sRB" = (
+/obj/structure/fluff/railing/border{
+	dir = 1
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "sTI" = (
 /obj/machinery/light/fueled/torchholder{
 	dir = 4
@@ -19156,6 +19351,57 @@
 	},
 /turf/closed/wall/mineral/stone,
 /area/under/cave)
+"tba" = (
+/obj/structure/closet/crate/chest{
+	name = "coal crate";
+	desc = "Coal to feed the forge and the smelter."
+	},
+/obj/item/ore/coal{
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/obj/item/ore/coal{
+	pixel_x = -4;
+	pixel_y = 1
+	},
+/obj/item/ore/coal{
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/obj/item/ore/coal{
+	pixel_x = -3;
+	pixel_y = -2
+	},
+/obj/item/ore/coal{
+	pixel_x = -2;
+	pixel_y = -4
+	},
+/obj/item/ore/coal{
+	pixel_x = 8;
+	pixel_y = -1
+	},
+/obj/item/ore/coal{
+	pixel_x = 0;
+	pixel_y = -1
+	},
+/obj/item/ore/coal{
+	pixel_x = 6;
+	pixel_y = -2
+	},
+/obj/item/ore/coal{
+	pixel_x = 0;
+	pixel_y = 0
+	},
+/obj/item/ore/coal{
+	pixel_x = -4;
+	pixel_y = 3
+	},
+/obj/item/ore/coal{
+	pixel_x = 7;
+	pixel_y = 2
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "tej" = (
 /obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/carpet/royalblack,
@@ -19382,6 +19628,21 @@
 "ujc" = (
 /turf/open/floor/wood,
 /area/indoors/town/church/inquisition)
+"ujt" = (
+/obj/structure/closet/crate/chest/neu{
+	name = "silver ore crate";
+	desc = "A little silver ore, kept apart from the rest."
+	},
+/obj/item/ore/silver{
+	pixel_x = 2;
+	pixel_y = -4
+	},
+/obj/item/ore/silver{
+	pixel_x = 1;
+	pixel_y = -3
+	},
+/turf/open/floor/herringbone,
+/area/indoors/town)
 "ukC" = (
 /obj/structure/handcart{
 	dir = 4
@@ -19474,21 +19735,6 @@
 	},
 /turf/open/floor/naturalstone,
 /area/indoors/town/church/inquisition)
-"uLy" = (
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/obj/item/ore/copper,
-/turf/open/floor/herringbone,
-/area/indoors/town)
 "uPE" = (
 /obj/structure/table/wood,
 /obj/item/candle/yellow/lit/infinite{
@@ -69645,9 +69891,9 @@ anU
 anU
 aMJ
 auO
-azr
-bLN
-aEe
+aTi
+aTi
+ejx
 aMJ
 aCB
 aaw
@@ -69788,13 +70034,13 @@ anU
 anU
 aMJ
 aUV
-aot
-ayC
-aEe
+sRB
+aTi
+tba
 aMJ
 aHe
 aaw
-apI
+hxl
 aMJ
 anU
 anU
@@ -69930,9 +70176,9 @@ anU
 anU
 anU
 atU
-avf
-awl
-uLy
+bsP
+rvF
+aTi
 aTi
 aur
 aaw
@@ -70360,9 +70606,9 @@ anU
 anU
 aMJ
 afe
-aql
-aEe
-aEe
+kHn
+kSo
+ujt
 aMJ
 aDm
 acZ
