@@ -38588,13 +38588,6 @@
 /area/indoors/town)
 "rxu" = (
 /obj/structure/closet/crate/crafted_closet,
-/obj/item/clothing/head/sack{
-	pixel_y = -5
-	},
-/obj/item/clothing/head/sack{
-	pixel_x = -5;
-	pixel_y = 7
-	},
 /obj/item/needle,
 /obj/item/natural/cloth,
 /turf/open/floor/blocks,
@@ -43858,7 +43851,6 @@
 /obj/item/clothing/cloak/raincloak/colored/mortus{
 	name = "cloak"
 	},
-/obj/item/clothing/head/sack,
 /obj/structure/closet/crate/crafted_closet/dark,
 /turf/open/floor/blocks,
 /area/indoors/town/cell)

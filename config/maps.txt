@@ -20,6 +20,11 @@ map blueveil
     votable
 endmap
 
+map holmar
+	maxplayers 0
+    votable
+endmap
+
 map tavella
     maxplayers 30
 endmap

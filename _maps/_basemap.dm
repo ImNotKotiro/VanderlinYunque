@@ -10,6 +10,8 @@
 		#include "map_files/debug/roguetest.dmm"
 		#include "map_files/daftmarsh/daftmarsh_outland.dmm"
 		#include "map_files/daftmarsh/daftmarsh.dmm"
+		#include "map_files/holmar/holmar_outland.dmm"
+		#include "map_files/holmar/holmar.dmm"
 		#include "map_files/kalypso/projectkalypso.dmm"
 		#include "map_files/rosewood/rosewood_forest.dmm"
 		#include "map_files/rosewood/rosewood_marsh.dmm"
